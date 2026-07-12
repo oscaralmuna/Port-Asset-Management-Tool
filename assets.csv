@@ -1,0 +1,61 @@
+Asset_ID,Asset_Name,Asset_Type,Site,Location,Purchase_Date,Last_Maintenance_Date,Next_Maintenance_Date,Condition_Rating,Status,Manufacturer
+PA0001,Terminal Tractor #1,Terminal Tractor,Bulk Wharf,Zone 12,2014-11-28,2025-08-13,2026-07-25,2,Operational,Konecranes
+PA0002,Lighting Tower #1,Lighting Tower,Maintenance Yard,Zone 2,2023-06-18,2026-04-12,2026-07-14,2,Operational,Caterpillar
+PA0003,Security Camera #1,Security Camera,Berth 2,Zone 7,2015-12-16,2025-08-06,2026-04-25,5,Out of Service,TMEIC
+PA0004,Lighting Tower #2,Lighting Tower,Berth 1,Zone 11,2021-12-12,2025-06-23,2027-01-30,4,Operational,Liebherr
+PA0005,RTG Crane #1,RTG Crane,Bulk Wharf,Zone 7,2020-12-20,2025-10-18,2027-05-16,1,Operational,Konecranes
+PA0006,Lighting Tower #3,Lighting Tower,Berth 2,Zone 11,2017-10-28,2025-07-15,2025-06-18,3,Operational,Konecranes
+PA0007,Reach Stacker #1,Reach Stacker,Container Terminal A,Zone 9,2012-08-15,2026-06-07,2027-02-06,3,Under Maintenance,Siemens
+PA0008,RTG Crane #2,RTG Crane,Fuel Wharf,Zone 5,2019-02-23,2026-05-09,2027-01-26,2,Out of Service,ABB
+PA0009,RTG Crane #3,RTG Crane,Maintenance Yard,Zone 2,2012-07-27,2026-04-04,2025-09-21,1,Under Maintenance,Konecranes
+PA0010,Forklift #1,Forklift,Gate Complex,Zone 4,2012-06-03,2025-06-19,2026-08-10,2,Operational,Caterpillar
+PA0011,Weighbridge #1,Weighbridge,Fuel Wharf,Zone 8,2012-11-28,2025-10-19,2026-07-20,1,Operational,ABB
+PA0012,Reach Stacker #2,Reach Stacker,Berth 1,Zone 10,2012-02-04,2026-02-10,2026-06-16,3,Operational,ABB
+PA0013,Terminal Tractor #2,Terminal Tractor,Berth 1,Zone 4,2023-01-02,2026-05-22,2025-07-24,4,Operational,Kalmar
+PA0014,Forklift #2,Forklift,Maintenance Yard,Zone 4,2012-06-03,2026-04-01,2026-06-16,3,Out of Service,Schneider
+PA0015,Conveyor Belt #1,Conveyor,Maintenance Yard,Zone 7,2020-03-31,2026-04-20,2027-02-17,1,Under Maintenance,Liebherr
+PA0016,Pump Station #1,Pump Station,Gate Complex,Zone 8,2023-04-21,2025-06-28,2026-07-27,3,Operational,Siemens
+PA0017,Pump Station #2,Pump Station,Fuel Wharf,Zone 2,2018-12-10,2026-03-01,2026-07-29,2,Under Maintenance,Konecranes
+PA0018,Pump Station #3,Pump Station,Container Terminal A,Zone 5,2014-02-21,2026-01-31,2026-07-13,4,Operational,Schneider
+PA0019,Lighting Tower #4,Lighting Tower,Berth 2,Zone 1,2012-05-23,2026-05-31,2026-07-29,5,Operational,Konecranes
+PA0020,Pump Station #4,Pump Station,Maintenance Yard,Zone 8,2019-09-21,2025-11-14,2027-07-30,5,Operational,Caterpillar
+PA0021,Quay Crane #1,Quay Crane,Gate Complex,Zone 5,2014-04-24,2026-01-12,2025-07-29,2,Out of Service,Schneider
+PA0022,STS Crane #1,STS Crane,Container Terminal B,Zone 5,2019-08-20,2026-05-09,2026-07-21,3,Out of Service,Siemens
+PA0023,Terminal Tractor #3,Terminal Tractor,Fuel Wharf,Zone 1,2023-05-24,2025-08-12,2026-02-15,3,Out of Service,Konecranes
+PA0024,Quay Crane #2,Quay Crane,Berth 2,Zone 3,2022-12-24,2025-08-07,2025-08-12,1,Operational,Caterpillar
+PA0025,RTG Crane #4,RTG Crane,Container Terminal B,Zone 10,2023-08-17,2025-07-25,2026-12-27,1,Out of Service,Liebherr
+PA0026,Forklift #3,Forklift,Container Terminal B,Zone 11,2017-06-21,2026-02-05,2027-01-04,2,Operational,TMEIC
+PA0027,Diesel Generator #1,Generator,Fuel Wharf,Zone 2,2024-04-22,2025-10-16,2025-09-29,3,Out of Service,ABB
+PA0028,RTG Crane #5,RTG Crane,Container Terminal B,Zone 9,2018-07-27,2026-04-01,2026-06-14,5,Operational,Kalmar
+PA0029,Reach Stacker #3,Reach Stacker,Bulk Wharf,Zone 3,2014-09-09,2025-09-02,2026-08-29,3,Out of Service,Siemens
+PA0030,Weighbridge #2,Weighbridge,Bulk Wharf,Zone 11,2022-03-12,2026-03-31,2026-09-28,2,Operational,Konecranes
+PA0031,Forklift #4,Forklift,Bulk Wharf,Zone 10,2019-10-17,2025-06-05,2026-12-20,2,Operational,Schneider
+PA0032,Forklift #5,Forklift,Berth 1,Zone 2,2015-01-07,2026-01-17,2026-01-04,1,Operational,Konecranes
+PA0033,Weighbridge #3,Weighbridge,Bulk Wharf,Zone 3,2014-08-10,2025-08-29,2027-03-11,3,Out of Service,Siemens
+PA0034,RTG Crane #6,RTG Crane,Berth 2,Zone 12,2021-03-04,2025-09-01,2027-06-12,1,Operational,Konecranes
+PA0035,Pump Station #5,Pump Station,Container Terminal A,Zone 1,2017-08-08,2025-12-03,2026-10-25,4,Operational,Liebherr
+PA0036,Conveyor Belt #2,Conveyor,Container Terminal B,Zone 11,2022-03-18,2025-12-08,2025-07-16,4,Under Maintenance,Konecranes
+PA0037,Conveyor Belt #3,Conveyor,Container Terminal A,Zone 3,2015-04-09,2026-05-26,2026-04-06,2,Operational,Caterpillar
+PA0038,Weighbridge #4,Weighbridge,Container Terminal B,Zone 5,2020-12-11,2025-06-13,2026-09-16,1,Operational,Schneider
+PA0039,Conveyor Belt #4,Conveyor,Container Terminal B,Zone 8,2016-09-03,2026-01-02,2026-05-14,4,Operational,Kalmar
+PA0040,Quay Crane #3,Quay Crane,Container Terminal B,Zone 7,2017-02-25,2026-01-16,2027-05-08,4,Operational,Liebherr
+PA0041,Weighbridge #5,Weighbridge,Gate Complex,Zone 11,2012-06-28,2025-12-20,2026-07-24,5,Operational,TMEIC
+PA0042,STS Crane #2,STS Crane,Bulk Wharf,Zone 1,2022-01-31,2025-08-06,2025-06-17,2,Operational,Caterpillar
+PA0043,Security Camera #2,Security Camera,Berth 2,Zone 7,2011-08-02,2026-03-02,2026-07-24,2,Under Maintenance,Siemens
+PA0044,Lighting Tower #5,Lighting Tower,Container Terminal B,Zone 6,2014-11-04,2026-05-03,2025-09-24,5,Operational,Liebherr
+PA0045,Weighbridge #6,Weighbridge,Berth 2,Zone 12,2017-10-12,2025-09-21,2026-09-25,2,Under Maintenance,Liebherr
+PA0046,Pump Station #6,Pump Station,Bulk Wharf,Zone 9,2021-08-30,2026-03-01,2025-10-05,2,Under Maintenance,Konecranes
+PA0047,Security Camera #3,Security Camera,Bulk Wharf,Zone 7,2012-03-24,2026-06-07,2025-07-19,2,Operational,Caterpillar
+PA0048,Security Camera #4,Security Camera,Fuel Wharf,Zone 8,2014-08-10,2025-10-24,2026-03-31,3,Out of Service,Schneider
+PA0049,Terminal Tractor #4,Terminal Tractor,Container Terminal A,Zone 11,2022-08-13,2026-01-13,2026-11-25,3,Out of Service,Liebherr
+PA0050,RTG Crane #7,RTG Crane,Container Terminal B,Zone 11,2017-07-22,2026-02-12,2025-06-14,4,Operational,Siemens
+PA0051,Quay Crane #4,Quay Crane,Container Terminal B,Zone 8,2022-11-19,2025-10-17,2025-10-20,2,Out of Service,Kalmar
+PA0052,Terminal Tractor #5,Terminal Tractor,Gate Complex,Zone 8,2015-07-22,2026-02-03,2026-09-23,1,Operational,ABB
+PA0053,Pump Station #7,Pump Station,Container Terminal B,Zone 3,2012-11-24,2025-10-13,2026-03-08,1,Operational,ABB
+PA0054,Diesel Generator #2,Generator,Container Terminal A,Zone 8,2012-08-08,2025-08-25,2026-10-27,3,Under Maintenance,Caterpillar
+PA0055,Lighting Tower #6,Lighting Tower,Maintenance Yard,Zone 3,2013-11-14,2025-10-20,2025-06-15,2,Operational,TMEIC
+PA0056,Lighting Tower #7,Lighting Tower,Maintenance Yard,Zone 11,2019-02-25,2026-01-18,2026-10-09,2,Operational,Kalmar
+PA0057,Forklift #6,Forklift,Fuel Wharf,Zone 6,2012-05-27,2026-04-27,2027-02-16,1,Operational,Caterpillar
+PA0058,Terminal Tractor #6,Terminal Tractor,Container Terminal A,Zone 12,2019-09-20,2026-05-06,2027-01-28,2,Operational,Schneider
+PA0059,Pump Station #8,Pump Station,Berth 1,Zone 4,2015-02-04,2025-11-20,2026-12-27,5,Out of Service,Siemens
+PA0060,Security Camera #5,Security Camera,Gate Complex,Zone 8,2024-05-20,2025-12-09,2027-03-30,2,Under Maintenance,Caterpillar
