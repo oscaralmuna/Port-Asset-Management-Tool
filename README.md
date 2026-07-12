@@ -2,40 +2,68 @@
 
 A very simple **Streamlit** app for learning how asset management tools work
 (and how to use Claude Code!). It reads asset data from a CSV file and shows
-an asset register, a dashboard, and a search/filter section — no database
-required.
+a dashboard, an asset register, and document/inspection report repositories
+— no database required.
+
+The app opens with the **Dashboard** tab active, and has four tabs in total:
+Dashboard, Asset Register, Documentation, and Inspection Reports.
 
 ## Project structure
 
 ```
 Port-Asset-Management-Tool/
 │
-├── app.py                     # Main Streamlit app (UI + page layout)
+├── app.py                     # Main Streamlit app (UI + all four tabs)
 ├── assets.csv                 # Sample data: 60 fake port assets
 ├── requirements.txt           # Python dependencies
 ├── README.md                  # This file
+├── documents/                 # Uploaded documentation, organized by Site/Asset Type
+├── inspection_reports/        # Uploaded inspection reports, organized by Site/Asset Type
 └── utils/
-    └── data_processing.py     # Data loading, filtering, and stats helpers
+    ├── data_processing.py     # Data loading, filtering, and stats helpers
+    └── file_storage.py        # Save/list/delete helpers for uploaded files
 ```
 
 ## Features
 
-1. **Asset Register** — a table of every asset, with all its details
-   (site, type, location, dates, condition, status).
-2. **Dashboard**:
+1. **🏠 Dashboard** (the default/home tab):
    - Total number of assets
    - Assets by asset type (bar chart)
    - Average condition rating
    - Overdue maintenance items
    - Assets due for maintenance in the next 30 days
    - Worst condition assets (top 5)
-3. **Search / Filter** (in the sidebar) — filter the whole app by:
+2. **📋 Asset Register** — a table of every asset, with all its details
+   (site, type, location, dates, condition, status).
+3. **📁 Documentation** — upload and browse reference documents (manuals,
+   drawings, photos, specs, etc.) organized by Site + Asset Type, so you
+   always have relevant documentation for a given asset type in one place.
+4. **🔍 Inspection Reports** — upload and browse past inspection reports,
+   also organized by Site + Asset Type.
+5. **Search / Filter** (in the sidebar) — filters the Dashboard and Asset
+   Register tabs by:
    - Site
    - Asset Type
    - Condition Rating (range slider)
 
 All the dashboard numbers and the register table update live based on
-whatever filters you choose.
+whatever filters you choose in the sidebar.
+
+### How Documentation & Inspection Reports work
+
+Both tabs work the same way:
+
+1. Pick a **Site** and an **Asset Type** from the dropdowns.
+2. Upload one or more files (accepted types: png, jpg, jpeg, pdf, doc, docx,
+   xls, xlsx) and click **Upload**.
+3. Files are saved on disk under `documents/<Site>/<Asset Type>/` (or
+   `inspection_reports/<Site>/<Asset Type>/`) and immediately show up in the
+   list below, where you can download or delete them.
+
+Uploaded files are tracked in git along with the rest of the project, so
+they travel with the repository. If you plan to store a lot of large or
+sensitive files, consider excluding these folders from git later (add
+`documents/` and `inspection_reports/` to `.gitignore`).
 
 ### About the Condition Rating scale
 
@@ -96,9 +124,12 @@ Dates should be in `YYYY-MM-DD` format.
 
 ## Why this structure?
 
-- **`app.py`** only handles the Streamlit UI (page layout, widgets, charts).
-- **`utils/data_processing.py`** holds all the "business logic" (loading the
-  CSV, filtering, computing stats) as small, testable functions.
+- **`app.py`** only handles the Streamlit UI (tabs, widgets, charts).
+- **`utils/data_processing.py`** holds the asset register "business logic"
+  (loading the CSV, filtering, computing stats) as small, testable functions.
+- **`utils/file_storage.py`** holds the file-repository logic used by the
+  Documentation and Inspection Reports tabs (saving, listing, and deleting
+  uploaded files).
 
 Keeping these separate makes the code easier to read and is a common
 pattern as apps grow beyond a single script.
